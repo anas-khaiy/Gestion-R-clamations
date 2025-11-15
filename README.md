@@ -1,3 +1,9 @@
+
+Description : Cette application permet aux clients de soumettre facilement leurs réclamations en fournissant toutes les informations nécessaires (type de problème, description, pièces jointes, etc.). Les équipes IT reçoivent ces demandes, peuvent les analyser et y répondre directement depuis la plateforme.
+Le système intègre également un suivi automatique par email, permettant aux clients d’être informés en temps réel de l’avancement de leur réclamation (réception, en cours de traitement, résolue).
+L’objectif du projet est d’assurer une communication efficace entre les clients et le support IT tout en améliorant la qualité et la rapidité du service.
+
+
 <img width="1696" height="1196" alt="image" src="https://github.com/user-attachments/assets/6b5916fc-9ec2-43a8-9d2a-2c8094a3e2fe" />
 <img width="1800" height="1226" alt="image" src="https://github.com/user-attachments/assets/01604237-29fd-4c4c-9839-d787e531765f" />
 <img width="1818" height="1226" alt="image" src="https://github.com/user-attachments/assets/19e47471-3fed-4fbb-b883-460305a48678" />
